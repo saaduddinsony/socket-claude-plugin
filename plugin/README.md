@@ -87,9 +87,10 @@ The [privacy page](./PRIVACY.md) says the same in full.
 
 ## Requirements and limits
 
-- Socket 0.12.1 or later. It brought access tokens with levels, an MCP address for every
-  project, and signing in from Claude. On older servers only the first project's address
-  works, with the project's service role key, which this plugin does not ask for.
+- Socket 0.12.1 or later. Access tokens with levels, an MCP address for every project, and
+  signing in from Claude arrived in 0.11.0; 0.12.1 is the release that keeps each project's
+  keys sealed, so it is the version to run. On older servers only the first project's
+  address works, with the project's service role key, which this plugin does not ask for.
 - One install connects one project. The `connect-socket` skill shows how to add another.
 - Socket's features depend on your server's version. Claude checks the server's
   capability list before proposing server functions, logs or the connection pooler.
