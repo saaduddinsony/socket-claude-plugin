@@ -1,5 +1,5 @@
 {
-  "name": "trysocket",
+  "name": "socket-baas",
   "description": "Plugins for Socket, the open-source self-hosted backend.",
   "owner": {
     "name": "trysocket.dev",
@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "trysocket",
+      "name": "socket-baas",
       "source": "./plugin",
       "description": "Work on an app whose backend is your own Socket server: read the real schema, write migrations, check row level security."
     }

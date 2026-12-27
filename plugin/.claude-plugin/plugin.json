@@ -1,6 +1,6 @@
 {
-  "name": "trysocket",
-  "displayName": "Socket Backend",
+  "name": "socket-baas",
+  "displayName": "Socket BaaS",
   "version": "0.1.0",
   "description": "Work on an app whose backend is your own Socket server, an open-source, self-hosted backend that speaks Supabase's APIs. Claude reads your real tables, writes migrations, checks row level security and knows what your server can do.",
   "author": {

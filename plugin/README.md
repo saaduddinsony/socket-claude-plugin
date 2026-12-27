@@ -1,4 +1,4 @@
-# Socket Backend for Claude
+# Socket BaaS for Claude
 
 ![Socket](./assets/icon.png)
 
@@ -36,7 +36,7 @@ has a one-line installer.
 **Claude Code.** Install the plugin from this repository:
 
 ```text
-/plugin install trysocket --marketplace saaduddinsony/socket-claude-plugin
+/plugin install socket-baas --marketplace saaduddinsony/socket-claude-plugin
 ```
 
 It asks for the MCP address and the access token,

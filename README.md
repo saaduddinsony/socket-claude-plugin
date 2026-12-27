@@ -1,4 +1,4 @@
-# Socket Backend for Claude
+# Socket BaaS for Claude
 
 The Claude plugin for [Socket](https://trysocket.dev), the open-source backend you run on
 your own server. It gives Claude a connection to your own Socket project and three skills
@@ -10,7 +10,7 @@ what you get, how to set it up in each Claude app, and what it sends and where.
 ## Install in Claude Code
 
 ```text
-/plugin install trysocket --marketplace saaduddinsony/socket-claude-plugin
+/plugin install socket-baas --marketplace saaduddinsony/socket-claude-plugin
 ```
 
 ## What is in this repository
