@@ -28,7 +28,7 @@ One Socket server holds several projects.
 ## Read before you write
 
 The MCP server only reads unless its address ends in `?read_only=false` and the access
-token may write. Start read only. Ask the user before you switch to writing, and say
+token, or the choice the user made when signing in, allows writing. Start read only. Ask the user before you switch to writing, and say
 what you are going to change.
 
 - Use `list_tables`, `list_extensions` and `list_migrations` to learn the schema before
@@ -46,7 +46,7 @@ Never change the schema with ad-hoc SQL on a database that holds real data. Writ
 migration file, so the change is reviewed, repeatable and can reach every environment.
 
 With the Supabase CLI (the user sets `SUPABASE_PROFILE` and `SUPABASE_ACCESS_TOKEN`; see
-`docs/supabase-cli.md` in the Socket repository):
+`docs/supabase-cli.md` on the `stable` branch of the Socket repository):
 
 ```bash
 supabase migration new add_orders          # creates supabase/migrations/<time>_add_orders.sql

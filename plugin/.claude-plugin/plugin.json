@@ -1,7 +1,7 @@
 {
   "name": "socket-baas",
   "displayName": "Socket BaaS",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Work on an app whose backend is your own Socket server, an open-source, self-hosted backend that speaks Supabase's APIs. Claude reads your real tables, writes migrations, checks row level security and knows what your server can do.",
   "author": {
     "name": "trysocket.dev",
@@ -23,7 +23,7 @@
     "supabase-compatible"
   ],
   "icon": "./assets/icon.png",
-  "supportUrl": "https://github.com/saaduddinsony/socket/issues",
+  "supportUrl": "https://github.com/saaduddinsony/socket-claude-plugin/issues",
   "privacyPolicyUrl": "https://github.com/saaduddinsony/socket-claude-plugin/blob/main/plugin/PRIVACY.md",
   "documentationUrl": "https://github.com/saaduddinsony/socket-claude-plugin/blob/main/plugin/README.md",
   "userConfig": {

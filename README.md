@@ -28,7 +28,8 @@ claude plugin validate ./plugin --profile directory --strict
 claude plugin validate .
 ```
 
-Socket itself, with its issue tracker, lives at
+Questions and bugs: [open an issue here](https://github.com/saaduddinsony/socket-claude-plugin/issues).
+Security problems: see [SECURITY.md](SECURITY.md). Socket itself lives at
 [saaduddinsony/socket](https://github.com/saaduddinsony/socket).
 
 ## License
