@@ -6,7 +6,7 @@ description: Use when the user wants to connect Claude to their Socket server, w
 # Connect Claude to a Socket server
 
 A Socket server belongs to the user, so there is no shared address. Everything comes from
-the user's own Socket dashboard. This describes Socket 0.11.0 and later; the version is
+the user's own Socket dashboard. This describes Socket 0.12.1 and later; the version is
 under Organization settings, Updates.
 
 1. **The MCP address of the project.** In the dashboard, open the project, choose
@@ -90,7 +90,7 @@ and let them decide to switch.
 | --- | --- | --- |
 | 401, using a token | No token, a wrong one, or one that was deleted | Create a new token and enter it again |
 | 401 after signing in, or Claude asks to reconnect | The connection ended: 30 days without use, a changed dashboard password, or Disconnect in the dashboard | Connect again and sign in |
-| Claude never offers to sign in | The server is older than 0.11.0, or `API_EXTERNAL_URL` in its `.env` does not start with `https://` | Update Socket or set the address, or use an access token |
+| Claude never offers to sign in | The server is older than 0.12.1, or `API_EXTERNAL_URL` in its `.env` does not start with `https://` | Update Socket or set the address, or use an access token |
 | 403 with "read only" | The address asks to write, the token may not | Remove `?read_only=false`, or use a token that may write |
 | 403 otherwise | The token may not read this project's database | Use a token with at least the read-only level |
 | 404 on `/projects/<ID>/mcp` | Wrong project ID, a token limited to other projects, or a Socket version from before projects had their own MCP address | Check the ID in the dashboard and the token's projects, then update Socket |
