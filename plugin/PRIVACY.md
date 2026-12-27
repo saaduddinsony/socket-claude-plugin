@@ -1,7 +1,8 @@
 # Privacy: Socket BaaS plugin for Claude
 
-This page describes what the Socket BaaS plugin for Claude does with data. It covers
-the plugin only. Your Socket server is yours: what it stores and who can reach it is
+This page describes what the Socket BaaS plugin for Claude does with data, and what moves
+when you connect Claude to your Socket server, with the plugin or without it. It covers
+nothing else. Your Socket server is yours: what it stores and who can reach it is
 decided by whoever runs it.
 
 ## What the plugin is
