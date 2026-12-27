@@ -39,6 +39,11 @@ what you are going to change.
   any schema change and fix what it reports before you say the work is done.
 - `get_logs` answers "logs are not available" on a server without a log service. That
   does not mean nothing went wrong: say that you could not check the logs.
+- A writing connection runs as the project's own database owner, not a superuser. Almost
+  everything works (tables, policies, functions, the common extensions), but a few
+  server-admin actions are refused, such as installing a rare superuser-only extension or
+  changing another project's data. That is expected: tell the user to do those from the
+  dashboard rather than trying to work around it.
 
 ## Change the schema with migrations
 

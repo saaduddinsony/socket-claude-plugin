@@ -22,7 +22,7 @@ with your real schema in front of it, instead of guessing.
 
 ## Before you start
 
-You need a Socket server you can sign in to, version 0.12.1 or later, and from its dashboard:
+You need a Socket server you can sign in to, version 0.12.3 or later, and from its dashboard:
 
 1. The MCP address of your project. Open the project, choose **Connect**, then **MCP**.
 2. For Claude Code, an access token. Open **Account**, then **Access Tokens**, and create
@@ -87,8 +87,8 @@ The [privacy page](./PRIVACY.md) says the same in full.
 
 ## Requirements and limits
 
-- Socket 0.12.1 or later. Access tokens with levels, an MCP address for every project, and
-  signing in from Claude arrived in 0.11.0; 0.12.1 is the release that keeps each project's
+- Socket 0.12.3 or later. Access tokens with levels, an MCP address for every project, and
+  signing in from Claude arrived in 0.11.0; 0.12.3 is the release that keeps each project's
   keys sealed, so it is the version to run. On older servers only the first project's
   address works, with the project's service role key, which this plugin does not ask for.
 - One install connects one project. The `connect-socket` skill shows how to add another.
